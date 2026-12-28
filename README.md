@@ -2,7 +2,7 @@
 [![My Skills](https://skillicons.dev/icons?i=dotnet,react,angular,python,java,nodejs,nest,js,ts,html,css)](https://skillicons.dev)
 
 
-### I´ve been working an fullstack dev since 2018 want to contact me?
+### I´ve been working as an fullstack dev since 2018 want to contact me?
 
 ### [WhatsApp](https://wa.me/+5531995348353).   [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=pedroamanciodeveloper@gmail.com).
 
